@@ -1,6 +1,6 @@
 # Hi, I'm Abip Mahat 👋
 
-BSc CSIT student interested in **Web Application Security, Backend Development, and Security Research**.
+Just some guy from Nepal interested in **Web Application Security, Backend Development, and Security Research**.
 
 - 🔎 ~15 accepted security vulnerability reports across various platforms
 - 🏆 National Capture The Flag (CTF) Competition Winner
