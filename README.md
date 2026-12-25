@@ -5,7 +5,7 @@ Just some guy from Nepal interested in **Web Application Security, Backend Devel
 - 🔎 ~20 valid security vulnerability reports identified across platforms like chess.com, TryHackMe, and others
 - 🏆 National Capture The Flag (CTF) Competition Winner
 - 🐍 Building applications and security projects with Python and Flask
-- 🛠️ Open source contributions in security projects like OWASP Nettacker.
+- 🛠️ Open source contributions in security projects like OWASP Nettacker
 - 🗺️ Exploring application security, vulnerability research, and web development
 - 🛡️ Familiarity with security tools like burp suite, nmap, wireshark and many more.
 
